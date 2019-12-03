@@ -29,3 +29,20 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 3. sudo service mysql start
 4. sudo mysql_secure_installation
 5. sudo mysql -u root -p
+
+#### Node.jsのインストール
+1. sudo apt install -y nodejs npm
+2. sudo npm install n -g
+3. sudo n stable
+4. sudo apt purge -y nodejs npm
+5. exec $SHELL -l
+6. node -v
+
+#### Yarnのインストール（hadoopのyarnとは違うので）
+1. curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+2. echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+3. sudo apt update
+4. sudo apt install yarn
+5. yarn --version
+
+
