@@ -20,3 +20,6 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 4. ruby -v
 5. gem list
 
+#### rails のインストール
+1. gem install rails
+
