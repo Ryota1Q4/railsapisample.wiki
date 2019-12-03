@@ -6,7 +6,7 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 
 #### rbenvのインストール
 1. git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
-2. echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
+2. echo 'export PATH="$HOME/.rbenv/bin:$HOME/.rbenv/shims:$PATH"' >> ~/.bash_profile
 3. echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 4. exec $SHELL -l
 
@@ -16,3 +16,5 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 #### ruby 2.6.5のインストール
 1. rbenv install 2.6.5
 2. rbenv global 2.6.5
+3. rbenv versions
+4. ruby -v
