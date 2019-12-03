@@ -24,7 +24,7 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 1. gem install rails
 
 #### Mysqlのインストール
-1. sudo apt-get install mysql-server mysql-client
+1. sudo apt-get install mysql-server mysql-client libmysqlclient-dev
 2. sudo service mysql status
 3. sudo service mysql start
 4. sudo mysql_secure_installation
@@ -45,4 +45,7 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 4. sudo apt install yarn
 5. yarn --version
 
-
+#### プロジェクトのひな型作成
+1. rails new hello -d mysql
+2. gem install mysql2 -v '0.5.3' --source 'https://rubygems.org/'
+3. rails new hello -d mysql
