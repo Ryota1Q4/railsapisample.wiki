@@ -1,9 +1,8 @@
 Windows 10のWSLでUbuntu入れて、Rails等のインストールしたときのメモ
 
 #### Rubyに必要なソフトのインストール
-`sudo apt-get update`
-
-$ sudo apt-get install git gcc build-essential libreadline-dev zlib1g-dev libssl-dev
+`$ sudo apt-get update`
+`$ sudo apt-get install git gcc build-essential libreadline-dev zlib1g-dev libssl-dev`
 
 # rbenvのインストール
 3. git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
