@@ -23,3 +23,9 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 #### rails のインストール
 1. gem install rails
 
+#### Mysqlのインストール
+1. sudo apt-get install mysql-server mysql-client
+2. sudo service mysql status
+3. sudo service mysql start
+4. sudo mysql_secure_installation
+5. sudo mysql -u root -p
