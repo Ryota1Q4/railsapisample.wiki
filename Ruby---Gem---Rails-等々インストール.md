@@ -18,3 +18,5 @@ Windows 10のWSLでUbuntu入れて、Rails等のインストールしたとき�
 2. rbenv global 2.6.5
 3. rbenv versions
 4. ruby -v
+5. gem list
+
