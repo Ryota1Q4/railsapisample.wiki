@@ -1,6 +1,7 @@
-MySQLをインストール後、railsからMySQLにアクセスできない。また、sudoしないと、mysqlコマンドでログインできない。
+***事象
+MySQLをインストール後、railsからMySQLにアクセスできない。また、sudoしないと、mysqlコマンドでDBにログインできない。
 
-対処法
+***対処法
 1. sudo mysql -u root
 2. mysql.userのpluginカラム値を更新
 ```
