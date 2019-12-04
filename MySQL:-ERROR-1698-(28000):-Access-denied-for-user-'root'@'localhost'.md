@@ -2,7 +2,7 @@ MySQLをインストール後、railsからMySQLにアクセスできない。�
 
 対処法
 1. sudo mysql -u root
-2. pluginを更新
+2. mysql.userのpluginカラム値を更新
 ```
 mysql> select user, host, plugin from mysql.user;
 +------------------+-----------+-----------------------+
