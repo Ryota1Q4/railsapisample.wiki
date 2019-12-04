@@ -3,6 +3,7 @@ MySQLをインストール後、railsからMySQLにアクセスできない。�
 対処法
 1. sudo mysql -u root
 2. pluginを更新
+```
 mysql> select user, host, plugin from mysql.user;
 +------------------+-----------+-----------------------+
 | user             | host      | plugin                |
@@ -30,6 +31,7 @@ mysql> select user, host, plugin from mysql.user;
 4 rows in set (0.00 sec)
 
 mysql> exit
+```
 3. sudo service mysql stop
 4. sudo service mysql start
 5. (sudoなしで) mysql -u root
