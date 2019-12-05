@@ -6,4 +6,8 @@ Railsでサンプルアプリを作成し、自動で作られるもの、コー
 
 #### 手順
 1. rails new rails_bookmark --skip-action-mailer --skip-active-storage --skip-action-cable -d mysql
-2. 
+2. cd rails_bookmark/
+3. rails generate scaffold Bookmark url:string title:string
+4. rails db:create
+5. rails db:migrate
+
