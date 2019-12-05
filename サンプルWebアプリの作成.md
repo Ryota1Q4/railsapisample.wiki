@@ -5,4 +5,5 @@ Railsでサンプルアプリを作成し、自動で作られるもの、コー
 [こちらを参照](https://github.com/Ryota1Q4/railsapisample/wiki/Win-10-WSL-(Ubuntu)%E4%B8%8A%E3%81%A7Rails%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89(Docker%E3%81%AA%E3%81%97))
 
 #### 手順
-
+1. rails new rails_bookmark --skip-action-mailer --skip-active-storage --skip-action-cable -d mysql
+2. 
