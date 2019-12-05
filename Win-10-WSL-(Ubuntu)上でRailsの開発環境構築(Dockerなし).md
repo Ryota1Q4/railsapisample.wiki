@@ -1,4 +1,5 @@
-Windows 10のWSLでUbuntu入れて、Rails等のインストールしたときのメモ
+#### 目的
+Windows 10のWSL(Ubuntu)にRailsの開発環境を構築する。ここではDockerを使用しない。
 
 #### Rubyに必要なソフトのインストール
 1. sudo apt-get update
