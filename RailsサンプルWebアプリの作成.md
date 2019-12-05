@@ -10,4 +10,8 @@ Railsでサンプルアプリを作成し、自動で作られるもの、コー
 3. rails generate scaffold Bookmark url:string title:string
 4. rails db:create
 5. rails db:migrate
+6. rails routes
+   (各ルーティングが分かる)
+7. rails server
+
 
