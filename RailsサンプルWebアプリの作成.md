@@ -5,8 +5,8 @@
 #### 環境
 [こちらを参照](https://github.com/Ryota1Q4/railsapisample/wiki/Win-10-WSL-(Ubuntu)%E4%B8%8A%E3%81%A7Rails%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89(Docker%E3%81%AA%E3%81%97))
 
-### 目的1のための手順と理解したこと
-#### 手順
+#### 目的1のための手順と理解したこと
+##### 手順
 1. rails new rails_bookmark --skip-action-mailer --skip-active-storage --skip-action-cable -d mysql
 2. cd rails_bookmark/
 3. rails generate scaffold Bookmark url:string title:string
@@ -16,7 +16,7 @@
    (各ルーティングが分かる)
 7. rails server
 
-#### 理解したこと
+##### 理解したこと
 1. rails newでスケルトンを作成した後、開発したアプリは下記のフォルダにある
     * /app
     * /config
