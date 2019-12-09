@@ -20,3 +20,12 @@
 1. rails newでスケルトンを作成した後、開発するアプリ（モデル、ビュー、コントローラ）は下記のフォルダに入る
     * /app
 
+#### 目的2で理解したこと
+1. ルーティング情報は、config/routes.rbに記載されている。また、rails routesでも分かる。
+2. 
+```
+> rails routes
+       Prefix Verb   URI Pattern                   Controller#Action
+    bookmarks GET    /bookmarks(.:format)          bookmarks#index
+```
+
