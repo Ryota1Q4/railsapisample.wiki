@@ -46,6 +46,6 @@ bookmarks_controller.rbのindexメソッド
 
 4. 全体の流れ
 
-
+![RailsのMVC](images/rails_route.jpg)
 
 
