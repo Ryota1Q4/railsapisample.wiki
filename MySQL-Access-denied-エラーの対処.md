@@ -1,6 +1,11 @@
 #### 事象
 MySQLをインストール後、railsからMySQLにアクセスできない。また、sudoしないと、mysqlコマンドでDBにログインできない。
 
+エラーメッセージ：
+```
+MySQL: ERROR 1698 (28000): Access denied for user 'root'@'localhost'
+```
+
 #### 対処法
 1. sudo mysql -u root
 2. mysql.userのpluginカラム値を更新
