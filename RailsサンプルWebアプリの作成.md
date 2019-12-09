@@ -27,7 +27,9 @@
        Prefix Verb   URI Pattern                   Controller#Action
     bookmarks GET    /bookmarks(.:format)          bookmarks#index
 ```
-上記の場合、GETで/bookmarksにアクセスした場合、bookmarksコントローラーのindexメソッドにマップされていることを示す。bookmarksコントローラーは、/app/controllersフォルダのbookmarks_controller.rbに対応する。
+上記の場合、GETで/bookmarksにアクセスした場合、bookmarksコントローラーのindexメソッドにマップされていることを示す。
+
+bookmarksコントローラーは、/app/controllersフォルダのbookmarks_controller.rbに対応する。
 
 bookmarks_controller.rbのindexメソッド
 ```
