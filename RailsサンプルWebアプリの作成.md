@@ -22,6 +22,7 @@
 
 #### 目的2で理解したこと
 1. ルーティング情報は、config/routes.rbに記載されている。また、rails routesでも分かる。
+2. ルーティングに対するコントローラー
 ```
 > rails routes
        Prefix Verb   URI Pattern                   Controller#Action
@@ -39,5 +40,11 @@ bookmarks_controller.rbのindexメソッド
     @bookmarks = Bookmark.all
   end
 ```
+3. コントローラーに対するビュー
+/app/controllers/bookmarksに対するビューは、/app/views/bookmarksフォルダに存在する。そのフォルダに、コントローラーのメソッド（アクション）に対応するhtmlファイルが存在する。
+
+4. 全体の流れ
+
+
 
 
