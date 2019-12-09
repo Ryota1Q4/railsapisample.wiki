@@ -41,6 +41,7 @@ bookmarks_controller.rbのindexメソッド
   end
 ```
 3. コントローラーに対するビュー
+
 /app/controllers/bookmarksに対するビューは、/app/views/bookmarksフォルダに存在する。そのフォルダに、コントローラーのメソッド（アクション）に対応するhtmlファイルが存在する。
 
 4. 全体の流れ
