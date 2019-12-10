@@ -1,3 +1,7 @@
+#### 目的
+WSLのUbuntu側でもDockerコマンドを利用できるようにする。
+
+#### 手順
 1. Docker for WindowsのSettingsで「Expose daemon on tcp://localhost:2375 without TLS」にチェックをいれる。
 2. Ubuntu(WSL)で下記コマンドを実行し、Windows側Dockerにアクセスできるようにする
 ```
