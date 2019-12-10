@@ -16,4 +16,4 @@ stable"
 7. docker --version
 8. docker ps -a
 
-
+No8のコンテナ一覧の結果は、Windows側で実行した結果と同じ。
